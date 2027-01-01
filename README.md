@@ -140,6 +140,14 @@ Star the repo if you find it useful!
 
 ## ⚠️ Disclaimer
 
-
-
 - This is a **community-curated** list — not exhaustive and not an endorsement.
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Autonomous-Security-Operations-Xsiam&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Autonomous-Security-Operations-Xsiam&type=date&legend=top-left)
+
+## 💖 Support
+
+Thank you for exploring this curated Autonomous Security Operations (XSIAM) resource! If you found it helpful, please consider **starring**, **forking**, and **sharing** this repository with your SecOps and detection engineering peers.
+
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
