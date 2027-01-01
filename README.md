@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Palo Alto Networks Cortex XSIAM](https://paloaltonetworks.com)**  
-
-  AI-driven autonomous security operations platform consolidating SIEM, SOAR, XDR, ASM, and threat intelligence into a unified data foundation for automated detection and remediation.
-
-
-
-- **[CrowdStrike Falcon Next-Gen SIEM](https://crowdstrike.com)**  
-
-  Cloud-native AI-powered SIEM unifying first-party Falcon XDR telemetry, third-party data ingestion, Charlotte AI agentic investigation, and automated SOAR workflows.
-
-
-
-- **[Google Security Operations (Chronicle)](https://google.com)**  
-
-  Petabyte-scale cloud SIEM, SOAR, and Gemini-powered SecOps suite combining YARA-L detections, Google Threat Intelligence, and autonomous alert triage and response.
-
-
-
-- **[Microsoft Sentinel](https://microsoft.com)**  
-
-  Cloud-native SIEM and SOAR platform integrated with Security Copilot and Microsoft Defender XDR for AI-assisted threat hunting, UEBA, and automated playbook remediation.
-
-
-
-- **[Splunk Enterprise Security (Cisco)](https://splunk.com)**  
-
-  Enterprise analytics-driven SIEM and security operations suite featuring risk-based alerting (RBA), AI assistant investigation, SOAR automation, and threat intelligence correlation.
-
-
-
-- **[Exabeam (New-Scale Security Operations Platform)](https://exabeam.com)**  
-
-  Cloud-native AI-driven SIEM and User and Entity Behavior Analytics (UEBA) platform automating threat detection, Smart Timelines investigation, and SOC workflows.
-
-
-
-- **[Securonix (Unified Defense SIEM)](https://securonix.com)**  
-
-  Cloud-native Next-Gen SIEM combining behavioral analytics, autonomous AI threat hunting, threat intelligence enrichment, and SOAR response on a Snowflake data lake.
-
-
-
-- **[IBM QRadar SIEM & Log Insights](https://ibm.com)**  
-
-  Enterprise security intelligence and SIEM platform offering real-time event/flow correlation, AI-assisted alert prioritization, and automated incident response orchestration.
-
-
-
-- **[Stellar Cyber (Open XDR Platform)](https://stellarcyber.ai)**  
-
-  AI-driven Open XDR and autonomous SOC platform unifying Next-Gen SIEM, NDR, UEBA, TIP, and automated response across heterogeneous security tools.
-
-
-
-- **[Hunters (SOC Platform)](https://hunters.security)**  
-
-  Autonomous SOC and Next-Gen SIEM platform built on open security data lakes featuring automated alert correlation, attack-story reconstruction, and AI-assisted investigation.
+| Platform | Description | Pricing | Free Tier Limit |
+| :--- | :--- | :--- | :--- |
+| **[Palo Alto Networks Cortex XSIAM](https://paloaltonetworks.com)** | AI-driven autonomous security operations platform consolidating SIEM, SOAR, XDR, ASM, and threat intelligence into a unified data foundation for automated detection and remediation. | Starts at ~$200,000/yr (enterprise bundle) | 30-day guided PoC trial with scoped tenant |
+| **[CrowdStrike Falcon Next-Gen SIEM](https://crowdstrike.com)** | Cloud-native AI-powered SIEM unifying first-party Falcon XDR telemetry, third-party data ingestion, Charlotte AI agentic investigation, and automated SOAR workflows. | Starts at $184.99/endpoint/yr (Falcon Enterprise + Next-Gen SIEM) | 15-day free trial (up to 10GB/day ingestion) |
+| **[Google Security Operations (Chronicle)](https://google.com)** | Petabyte-scale cloud SIEM, SOAR, and Gemini-powered SecOps suite combining YARA-L detections, Google Threat Intelligence, and autonomous alert triage and response. | Starts at $1.00/GB ingested (Standard tier) | 30-day Google Cloud SecOps trial ($300 GCP credit) |
+| **[Microsoft Sentinel](https://microsoft.com)** | Cloud-native SIEM and SOAR platform integrated with Security Copilot and Microsoft Defender XDR for AI-assisted threat hunting, UEBA, and automated playbook remediation. | Starts at $2.46/GB ingested (Pay-As-You-Go) | 31-day free trial (up to 10GB/day); free Microsoft 365 Defender data ingestion |
+| **[Splunk Enterprise Security (Cisco)](https://splunk.com)** | Enterprise analytics-driven SIEM and security operations suite featuring risk-based alerting (RBA), AI assistant investigation, SOAR automation, and threat intelligence correlation. | Starts at $150/GB/day/yr (Splunk Cloud + ES) | 14-day free cloud trial (up to 5GB/day) |
+| **[Exabeam (New-Scale Security Operations Platform)](https://exabeam.com)** | Cloud-native AI-driven SIEM and User and Entity Behavior Analytics (UEBA) platform automating threat detection, Smart Timelines investigation, and SOC workflows. | Starts at ~$25,000/yr (based on user/entity count) | 30-day guided cloud PoC trial |
+| **[Securonix (Unified Defense SIEM)](https://securonix.com)** | Cloud-native Next-Gen SIEM combining behavioral analytics, autonomous AI threat hunting, threat intelligence enrichment, and SOAR response on a Snowflake data lake. | Starts at ~$30,000/yr (per-EPS / user tier) | 30-day guided PoC trial |
+| **[IBM QRadar SIEM & Log Insights](https://ibm.com)** | Enterprise security intelligence and SIEM platform offering real-time event/flow correlation, AI-assisted alert prioritization, and automated incident response orchestration. | Starts at $1,000/mo (QRadar on Cloud, 100 EPS) | 14-day IBM Security QRadar Community Edition (up to 50 EPS) |
+| **[Stellar Cyber (Open XDR Platform)](https://stellarcyber.ai)** | AI-driven Open XDR and autonomous SOC platform unifying Next-Gen SIEM, NDR, UEBA, TIP, and automated response across heterogeneous security tools. | Starts at ~$25,000/yr (per-sensor / data volume) | 30-day guided Open XDR PoC trial |
+| **[Hunters (SOC Platform)](https://hunters.security)** | Autonomous SOC and Next-Gen SIEM platform built on open security data lakes featuring automated alert correlation, attack-story reconstruction, and AI-assisted investigation. | Starts at ~$50,000/yr (flat-rate data-source tier) | 14-day guided SOC platform PoC |
 
 
 
