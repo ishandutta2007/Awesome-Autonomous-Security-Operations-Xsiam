@@ -40,6 +40,10 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
+## Sector Overview & Market Dynamics
+
+The global Autonomous Security Operations (XSIAM), Next-Gen SIEM, and SOAR market is estimated at **$14B–$18B+**, driven by AI-assisted triage and high-scale security data lakes. The sector is **moderately fragmented**, with hyperscalers and platformized cybersecurity leaders (Microsoft, Google, Cisco/Splunk, Palo Alto Networks, CrowdStrike) consolidating share while specialized AI-native and open-data-lake challengers compete on flexibility and cost.
+
 ## SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
