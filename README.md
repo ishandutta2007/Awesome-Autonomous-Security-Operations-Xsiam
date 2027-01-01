@@ -24,23 +24,21 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 
 
-## Table of Contents
+## 📋 Table of Contents
 
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🛠️ Open-Source GitHub Projects](#️-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⚠️ Disclaimer](#️-disclaimer)
 
 
 
-## Sector Overview & Market Dynamics
+## 📊 Sector Overview & Market Dynamics
 
 The global Autonomous Security Operations (XSIAM), Next-Gen SIEM, and SOAR market is estimated at **$14B–$18B+**, driven by AI-assisted triage and high-scale security data lakes. The sector is **moderately fragmented**, with hyperscalers and platformized cybersecurity leaders (Microsoft, Google, Cisco/Splunk, Palo Alto Networks, CrowdStrike) consolidating share while specialized AI-native and open-data-lake challengers compete on flexibility and cost.
 
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Platform | Description | Pricing | Free Tier Limit | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -57,7 +55,7 @@ The global Autonomous Security Operations (XSIAM), Next-Gen SIEM, and SOAR marke
 
 
 
-## Open-Source GitHub Projects
+## 🛠️ Open-Source GitHub Projects
 
 - **[Vector](https://github.com/vectordotdev/vector)** [![GitHub stars](https://img.shields.io/github/stars/vectordotdev/vector?style=social&color=white)](https://github.com/vectordotdev/vector/stargazers)  
   Ultra-fast Rust-based security log parsing, PII redaction, and telemetry routing pipeline for SIEMs and security data lakes.
@@ -104,7 +102,7 @@ The global Autonomous Security Operations (XSIAM), Next-Gen SIEM, and SOAR marke
 - **[OpenSearch Security Analytics](https://github.com/opensearch-project/security-analytics)** [![GitHub stars](https://img.shields.io/github/stars/opensearch-project/security-analytics?style=social&color=white)](https://github.com/opensearch-project/security-analytics/stargazers)  
   Scalable open-source SIEM and security data lake engine featuring native Sigma rule execution, correlation engines, threat intelligence feeds, and ML anomaly detection.
 
-### Additional Strong Open-Source Options
+### ✨ Additional Strong Open-Source Options
 
 - **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers) — Cloud-native runtime security and threat detection engine for Kubernetes and Linux hosts.
 - **[Cortex (TheHive Project)](https://github.com/TheHive-Project/Cortex)** [![GitHub stars](https://img.shields.io/github/stars/TheHive-Project/Cortex?style=social&color=white)](https://github.com/TheHive-Project/Cortex/stargazers) — Open-source observable analysis and active response engine automating IOC enrichment at scale.
@@ -116,7 +114,7 @@ The global Autonomous Security Operations (XSIAM), Next-Gen SIEM, and SOAR marke
 
 
 
-## How to Contribute
+## 🤝 How to Contribute
 
 
 
@@ -134,7 +132,7 @@ Star the repo if you find it useful!
 
 
 
-## Disclaimer
+## ⚠️ Disclaimer
 
 
 
