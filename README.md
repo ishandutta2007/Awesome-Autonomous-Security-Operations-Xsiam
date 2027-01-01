@@ -1,3 +1,5 @@
+![Awesome Autonomous Security Operations (XSIAM) Banner](assets/banner.svg)
+
 # Awesome Autonomous Security Operations (XSIAM)
 
 ## Top Autonomous Security Operations, Next-Gen SIEM & AI SOC Ecosystem
